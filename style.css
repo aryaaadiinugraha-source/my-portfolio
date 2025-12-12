@@ -1,0 +1,155 @@
+/* RESET DAN FONT DASAR */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f0f4f8; /* Background lebih terang, hampir putih kebiruan */
+}
+
+.container {
+    width: 85%; /* Sedikit lebih lebar */
+    max-width: 1100px;
+    margin: auto;
+    overflow: hidden;
+    padding: 30px 0;
+}
+
+/* --- HEADER STYLE --- */
+header {
+    background: #001f3f; /* Warna Navy Blue gelap */
+    color: #ffffff;
+    padding-top: 40px;
+    min-height: 80px;
+    border-bottom: 5px solid #FF8C00; /* Aksen Orange */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+header h1 {
+    text-align: center;
+    text-transform: uppercase;
+    margin-bottom: 5px;
+    letter-spacing: 2px;
+}
+
+header .tagline {
+    text-align: center;
+    font-size: 1.2em;
+    font-style: normal;
+    padding-bottom: 20px;
+    color: #c0c0c0;
+}
+
+/* --- SECTIONS --- */
+section {
+    padding: 40px 0;
+    margin-bottom: 25px;
+    background: #ffffff;
+    border-radius: 10px; /* Sudut membulat */
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+}
+
+section h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #001f3f; /* Warna Navy Blue */
+    text-transform: uppercase;
+    border-bottom: 2px solid #FF8C00; /* Garis bawah aksen */
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+/* --- ABOUT SECTION --- */
+.about-content {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    padding: 0 20px;
+}
+
+.profile-pic {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #FF8C00; /* Aksen Orange */
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s ease;
+}
+
+.profile-pic:hover {
+    transform: scale(1.05); /* Efek hover */
+}
+
+/* --- SKILLS SECTION --- */
+#skills {
+    background: #f8f8f8; /* Warna background berbeda untuk kontras */
+}
+
+.skills-list {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.skills-list li {
+    background: #001f3f; /* Latar belakang Navy */
+    color: #ffffff;
+    padding: 12px 20px;
+    border-radius: 25px; /* Pill shape */
+    font-weight: 600;
+    transition: background 0.3s ease;
+}
+
+.skills-list li:hover {
+    background: #FF8C00; /* Hover menjadi Orange */
+}
+
+/* --- CONTACT SECTION --- */
+#contact {
+    background: #001f3f;
+    color: #fff;
+    text-align: center;
+    border-radius: 0;
+}
+
+#contact a {
+    color: #FF8C00; /* Link warna Orange */
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+#contact a:hover {
+    color: #fff;
+}
+
+/* --- FOOTER --- */
+footer {
+    background: #001a33; /* Warna lebih gelap dari header */
+    color: #aaa;
+    text-align: center;
+    padding: 15px;
+    font-size: 0.9em;
+}
+
+/* --- MEDIA QUERIES (Responsiveness) --- */
+@media (max-width: 768px) {
+    .container {
+        width: 95%;
+    }
+    .about-content {
+        flex-direction: column;
+        text-align: center;
+    }
+    .profile-pic {
+        margin-bottom: 20px;
+    }
+}
